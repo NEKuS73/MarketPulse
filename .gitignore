@@ -1,0 +1,47 @@
+#СЕКРЕТЫ
+.env
+.env.local
+.env.*.local
+
+#НОД ДЖС
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+#РЕАКТ БИЛДЫ
+frontend/dist/
+frontend/build/
+
+#БИНАРНИКИ
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+main
+mPlaceAnalytics
+cmd/server/main
+
+#ДОКЕР
+*.log
+
+#РЕДАКТОРЫ КОДА
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+#ОСКИ
+.DS_Store
+Thumbs.db
+desktop.ini
+
+#ЛОГИ И ВРЕМЕННЫЕ ФАЙЛЫ
+*.log
+tmp/
+temp/
+
+#ДАННЫЕ ДБШКИ
+pgdata/
