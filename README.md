@@ -83,6 +83,14 @@ Before you begin, ensure you have:
 
 _(To stop the application and keep the data, run `docker compose down`. To completely wipe the database, run `docker compose down -v`)._
 
+### Note for reviewers
+
+- `node_modules/` and `.env` are intentionally not included in this archive.
+- `node_modules/` is generated automatically by Docker during `docker compose up --build`
+  (or by running `npm install` inside `frontend/`).
+- `.env` contains secret API keys and must be created locally:
+  copy `.env.example` to `.env` and insert your OpenRouter API key.
+
 ## 📂 Project Structure
 
 ```
